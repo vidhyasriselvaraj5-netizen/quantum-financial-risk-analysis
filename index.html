@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quantum Financial Risk & Fraud Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Quantum Financial Risk Analysis</h1>
+
+<form>
+
+<label>Transaction Amount (₹)</label>
+<input type="number" id="amount" placeholder="Enter Amount">
+
+<label>Transaction Time</label>
+<select id="time">
+    <option value="">Select Time</option>
+    <option value="AM">AM</option>
+    <option value="PM">PM</option>
+</select>
+
+<label>Location Risk Score (1-10)</label>
+<input type="number" id="location" min="1" max="10" placeholder="1 to 10">
+
+<button type="button" onclick="predict()">
+Analyze
+</button>
+
+</form>
+
+<h2 id="result"></h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
